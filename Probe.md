@@ -56,7 +56,7 @@ Dùng cho: livenessProbe.
 
 Lý do: Nếu Database bị chậm 1 chút mà bạn dùng probe check DB cho Liveness, K8s sẽ restart App liên tục, làm tình hình tệ hơn (vòng lặp restart).
 
-## Mức độ Nâng cao: Check "Readiness" (Sự sẵn sàng)
+### Mức độ Nâng cao: Check "Readiness" (Sự sẵn sàng)
 Ở mức này, bạn cần đảm bảo ứng dụng có thể xử lý nghiệp vụ (ví dụ: xuất hóa đơn, gọi API thuế).
 
 Path: /actuator/health/readiness
